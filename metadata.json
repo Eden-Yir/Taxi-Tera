@@ -1,0 +1,6 @@
+{
+  "name": "TaxiTera",
+  "description": "Addis Ababa taxi terminal discovery and route navigation application with OSM-verified hub coordinates, interactive Leaflet map, search history, and dual light/dark themes.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
